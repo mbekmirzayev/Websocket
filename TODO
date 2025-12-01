@@ -1,0 +1,53 @@
+gunicorn
+uvicorn
+daphne
+
+
+10.30.12.115
+ws://localhost:8000/chat
+
+
+# Homework
+1. swaggerda qulfchalar
+2. user ga rasmga qoshish
+3. /api/v1/profile user malumotlarini update qilish
+4. refresh token apisini chiqarish kk
+
+5. /api/v1/chats
+[
+    {
+        'id': 2,
+        'full_name': 'Gayrat Botirov',
+        'image': 'rasm url',
+        'last_message': 'oxirgi xabar bu',
+        'last_message_created_at': ''
+    }
+]
+6. /api/v1/delete-account (POST)
+
+keyingi darsda
+1. 1-1, group
+2. is_read, is_edited
+3. online statusni olish
+4. front
+
+
+201
+Undocumented
+
+Response body
+
+{
+  "message": "success",
+  "data": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0NjEwNzM5LCJpYXQiOjE3NjQ1ODkxMzksImp0aSI6Ijc4NzcwZTBmYjk1MjQ4YWY5MjBiZDI3NzE3MWRkZWY2IiwidXNlcl9pZCI6IjIifQ.40u7yxd4-8ENJU7ZwB2tIeTNpxAaMtDw9yemU1zVFc4",
+    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2NzE4MTEzOSwiaWF0IjoxNzY0NTg5MTM5LCJqdGkiOiI4ZmFkNmQzNWM4MjM0OWEzYjUzYmU5ZjlkZWYwMzBjZSIsInVzZXJfaWQiOiIyIn0.CncfJj4Z1qA_cCmcB_xWFLeefPS2rgvjRlOXeAj_qrw",
+    "id": 2,
+    "phone": "998901001010",
+    "first_name": "",
+    "last_name": "",
+    "bio": null,
+    "image": null,
+    "is_new": true
+  }
+}

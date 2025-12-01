@@ -1,0 +1,20 @@
+[project]
+name = "websocket-p33"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "channels-redis>=4.3.0",
+    "channels[daphne]>=4.3.2",
+    "django>=5.2.8",
+    "django-filter>=25.2",
+    "django-rest-swagger>=2.2.0",
+    "djangorestframework-simplejwt>=5.5.1",
+    "drf-spectacular>=0.29.0",
+    "flake8>=7.3.0",
+    "isort>=7.0.0",
+    "pillow>=12.0.0",
+    "psycopg2-binary>=2.9.11",
+    "python-dotenv>=1.2.1",
+    "ujson>=5.11.0",
+]
